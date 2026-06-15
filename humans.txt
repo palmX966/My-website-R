@@ -1,0 +1,17 @@
+/* humans.txt - the people behind the pixels */
+
+You found the humans file. Most people never look. Good instincts.
+
+TEAM
+  PalmX - cybersecurity, AI security, and software engineering
+  Based in Jeddah. Operating wherever the threat model is.
+
+CONTACT
+  muhannad@palmxtechnology.sa
+
+DISCLOSURE
+  See /.well-known/security.txt before you publish anything spicy.
+
+COLOPHON
+  Hand-built static site. No tracking. No cookies we didn't tell you about.
+  If you're reading this, you probably also check response headers. Do that too.

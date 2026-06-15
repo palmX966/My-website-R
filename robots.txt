@@ -1,0 +1,16 @@
+# robots.txt
+#
+# To the well-behaved crawlers: welcome, help yourself.
+# To the ones ignoring this file anyway: we see you. Be polite.
+# To the human reading robots.txt by hand: you're our kind of weird.
+#   Hiring, by the way -> /.well-known/security.txt
+
+User-agent: *
+Allow: /
+
+# Nothing juicy is hidden here. The interesting stuff is in the
+# rendered DOM, and you already know that. Go on then.
+Disallow: /admin-totally-real-not-a-honeypot
+Disallow: /flag.txt
+
+Sitemap: https://palmxtechnology.sa/sitemap.xml

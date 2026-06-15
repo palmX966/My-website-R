@@ -1,0 +1,15 @@
+# PalmX - security contact (RFC 9116)
+#
+#   /\
+#  /  \   PalmX
+#  \  /   you read the security.txt of a security company. respect.
+#   \/
+#
+# Found something real? Nice. Send it before you tweet it.
+# Good-faith reports get a reply, credit, and possibly a job offer.
+# Just enumerating for fun? Hi. Say hello anyway.
+
+Contact: mailto:muhannad@palmxtechnology.sa
+Expires: 2027-06-14T00:00:00.000Z
+Preferred-Languages: en, ar
+Canonical: https://palmxtechnology.sa/.well-known/security.txt
